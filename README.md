@@ -20,7 +20,7 @@
 
 | Работа | Год | Описание |
 | --- | --- | --- |
-| [ДоброДел](https://github.com/paulmotyavin/academic-projects/tree/main/dobrodel) | 2025 | Дипломный проект для волонтёрской деятельности: Android-приложение, Telegram-бот и GraphQL API. |
+| [ДоброДел](https://github.com/paulmotyavin/academic-projects/tree/main/dobrodel) | 2025 | Дипломный проект для волонтёрской деятельности: Android-приложение, Telegram-бот, GraphQL API и PostgreSQL. |
 | [Квазар](https://github.com/paulmotyavin/academic-projects/tree/main/quasar) | 2024 | Курсовая система кинотеатра: Android, WPF и Firebase Realtime Database. |
 | [AviaPlace](https://github.com/paulmotyavin/academic-projects/tree/main/avia-place) | 2024 | Курсовое WPF-приложение поиска рейсов и бронирования авиабилетов с SQL Server. |
 | [Star Wars Website](https://github.com/paulmotyavin/academic-projects/tree/main/star-wars-website) | 2022 | Самостоятельный сайт на HTML, CSS и JavaScript с анимациями, видеопереходами и интерактивными элементами. |
@@ -32,7 +32,7 @@
 | Раздел | Материалы |
 | --- | --- |
 | [Тестирование ПО](https://github.com/paulmotyavin/software-testing) | Ручное тестирование, тест-план, тест-кейсы, отчёты о дефектах, MSTest, JUnit и отчёты JMeter. |
-| [Базы данных и инженерные практикумы](https://github.com/paulmotyavin/engineering-labs) | SQL Server, Git, Docker, CI, Grafana, Prometheus, Linux, Cisco Packet Tracer, Arduino, Jupyter Notebook и задания курса «Код будущего». |
+| [Базы данных и инженерные практикумы](https://github.com/paulmotyavin/engineering-labs) | SQL Server, ссылки на проекты с PostgreSQL и SQLite, Git, Docker, CI, Grafana, Prometheus, Linux, Cisco Packet Tracer, Arduino, Jupyter Notebook и задания курса «Код будущего». |
 | [Дополнительные проекты](ADDITIONAL-PROJECTS.md) | Другие приложения на C#, Kotlin, Java, Dart и Python, учебные API и Docker-практики. |
 
 ## Дополнительно
