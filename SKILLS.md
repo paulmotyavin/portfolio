@@ -4,11 +4,14 @@
 
 | Направление | Работы и материалы |
 | --- | --- |
-| Разработка | [Youth 3.0](projects/youth-3-0.md), [Wolrus Music Bot](projects/wolrus-music-bot.md), [бот сборов](projects/trip-collection-bot.md), учебные API и Star Wars |
+| Разработка на Python | aiogram, FastAPI, Strawberry GraphQL; [ДоброДел](https://github.com/paulmotyavin/academic-projects/tree/main/dobrodel), [Youth 3.0](projects/youth-3-0.md), [Wolrus Music Bot](projects/wolrus-music-bot.md), [бот сборов](projects/trip-collection-bot.md), учебные API и Star Wars |
 | Ручное тестирование | [Документы ручного тестирования](https://github.com/paulmotyavin/software-testing/tree/main/docs): тест-план Lamoda, таблица решений, тест-кейсы и семь отчётов о дефектах |
-| Автоматизация тестирования | [Решения MSTest и JUnit](https://github.com/paulmotyavin/software-testing), pytest для сценариев и миграций бота сборов |
+| Автоматизация тестирования | [Решения MSTest и JUnit](https://github.com/paulmotyavin/software-testing), pytest для [сценариев и миграций бота сборов](projects/trip-collection-bot.md) |
 | Нагрузочное тестирование | [Учебные отчёты JMeter](https://github.com/paulmotyavin/software-testing/tree/main/docs/jmeter); сценарий Locust в закрытом Django-проекте |
-| SQL и данные | JOIN, представления, процедуры и транзакции в [SQL-практикуме](https://github.com/paulmotyavin/engineering-labs/tree/main/databases), схемы ДоброДела и AviaPlace, SQLite и Alembic в боте сборов |
+| PostgreSQL | [ДоброДел](https://github.com/paulmotyavin/academic-projects/tree/main/dobrodel/database): схема, индексы, JSONB, PostGIS; [Youth 3.0](projects/youth-3-0.md), [Wolrus Music Bot](projects/wolrus-music-bot.md), [Autopark Bot](projects/autopark-bot.md) |
+| SQL и проектирование БД | JOIN, представления, процедуры, транзакции в [практикуме SQL Server](https://github.com/paulmotyavin/engineering-labs/tree/main/databases), [AviaPlace](https://github.com/paulmotyavin/academic-projects/tree/main/avia-place), SQLite в [боте сборов](projects/trip-collection-bot.md) |
+| Работа с БД из Python | Асинхронный SQLAlchemy и asyncpg в ДоброДеле и Telegram-ботах на PostgreSQL; миграции Alembic в Youth 3.0, Wolrus Music Bot, Autopark Bot и боте сборов |
+| Другие хранилища | Redis — состояния диалогов в Youth 3.0 и Autopark Bot; Firebase Realtime Database — [Квазар](https://github.com/paulmotyavin/academic-projects/tree/main/quasar) |
 | Техническая документация | Очищенные дипломная записка, руководство и протокол испытаний ДоброДела, курсовые схемы и сценарии Квазара и AviaPlace |
 | Проектирование | Бизнес-процессы и модели данных ДоброДела, диаграммы сценариев и алгоритмов Квазара |
 | Docker и CI | Dockerfile и Compose ботов, учебный Dockerfile xeyes и исторический Compose в [DevOps-практикуме](https://github.com/paulmotyavin/engineering-labs/tree/main/devops) |
