@@ -14,7 +14,7 @@
 | [Бот учёта сборов и поездок](projects/trip-collection-bot.md) | 2026 | Учёт взносов, напоминания, управление участниками и отчётность. Разработка по запросу. |
 | [Autopark Bot](projects/autopark-bot.md) | 2026 | MVP учёта автомобилей, водителей, аренды и обслуживания. Фриланс-заказ. |
 
-Для закрытых проектов организации и заказных работ здесь доступны технические описания и результаты проверок. Рабочие исходники не входят в этот каталог.
+Для закрытых проектов и заказных работ привожу описание архитектуры и своего вклада. Условия доступа к коду указаны на страницах проектов.
 
 ## Учебные и самостоятельные проекты
 
@@ -32,7 +32,7 @@
 | Раздел | Материалы |
 | --- | --- |
 | [Тестирование ПО](https://github.com/paulmotyavin/software-testing) | Ручное тестирование, тест-план, тест-кейсы, отчёты о дефектах, MSTest, JUnit и отчёты JMeter. |
-| [Базы данных и инженерные практикумы](https://github.com/paulmotyavin/engineering-labs) | SQL Server, ссылки на проекты с PostgreSQL и SQLite, Git, Docker, CI, Grafana, Prometheus, Linux, Cisco Packet Tracer, Arduino, Jupyter Notebook и задания курса «Код будущего». |
+| [Базы данных и инженерные практикумы](https://github.com/paulmotyavin/engineering-labs) | SQL Server, ссылки на проекты с PostgreSQL и SQLite, [Docker, CI/CD и мониторинг](https://github.com/paulmotyavin/engineering-labs/tree/main/devops), Git, Linux, Cisco Packet Tracer, Arduino, Jupyter Notebook и задания курса «Код будущего». |
 | [Дополнительные проекты](ADDITIONAL-PROJECTS.md) | Другие приложения на C#, Kotlin, Java, Dart и Python, учебные API и Docker-практики. |
 
 ## Дополнительно
